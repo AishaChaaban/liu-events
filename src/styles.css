@@ -1,0 +1,217 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #fff3b0; /* butter yellow background */
+  color: #002147;            /* dark blue text */
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Header */
+header {
+  background-color: #002147; /* dark blue header */
+  padding: 1em 2em;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  color: #FFD700 !important; /* always yellow text */
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #FFD700 !important;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+}
+
+nav ul li a {
+  color: #FFD700 !important;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #fff3b0; /* butter yellow on hover */
+}
+
+/* Main Section */
+main {
+  max-width: 900px;
+  margin: 2em auto;
+  background: white;
+  padding: 2em;
+  box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+  border-radius: 4px;
+}
+
+/* Headings */
+h1, h2 {
+  margin-bottom: 1em;
+  font-weight: 700;
+  color: #002147;
+}
+
+h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 0.5em;
+}
+
+/* Hero Section */
+.hero p {
+  font-size: 1.2rem;
+  text-align: center;
+  margin-bottom: 2em;
+  color: #444;
+}
+
+/* Table */
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.events-table th,
+.events-table td {
+  border: 1px solid #ddd;
+  padding: 0.75em 1em;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.events-table thead {
+  background-color: #002147; /* dark blue header for table */
+  color: white;
+}
+
+.events-table tbody tr:hover {
+  background-color: #f3f3f3;
+}
+
+/* Buttons */
+button, .btn {
+  background-color: #002147; /* dark blue */
+  color: #FFD700;            /* yellow text */
+  border: none;
+  padding: 0.5em 1em;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+button:hover, .btn:hover {
+  background-color: #001735; /* slightly darker blue on hover */
+  color: #fff3b0;            /* butter yellow text on hover */
+}
+
+/* Join Button */
+.join-button {
+  background-color: #002147;
+  color: #FFD700;
+  border: none;
+  padding: 0.3em 0.8em;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.join-button:hover {
+  background-color: #001735;
+  color: #fff3b0;
+}
+
+/* Drop Button */
+.drop-button {
+  background-color: #a30000; /* dark red */
+  color: white;
+  border: none;
+  padding: 0.3em 0.8em;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.drop-button:hover {
+  background-color: #6e0000;
+  color: white;
+}
+
+/* Footer */
+footer {
+  background-color: #002147;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  margin-top: 3em;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #FFD700;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Forms */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4em;
+  font-weight: 600;
+  color: #002147;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+  width: 100%;
+  padding: 0.5em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-size: 1em;
+  color: #002147;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #FFD700;
+  box-shadow: 0 0 3px #FFD700;
+}
